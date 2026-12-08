@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-01T03:52:55+00:00",
+  "synced_at": "2026-12-08T02:59:14+00:00",
   "author": {
     "recid": "2163140",
     "name": "Xiao Wang",
@@ -7,9 +7,29 @@
     "orcid": "0000-0003-2898-3355",
     "profile_url": "https://inspirehep.net/authors/2163140?ui-citation-summary=true"
   },
-  "publication_count": 16,
+  "publication_count": 17,
   "peer_reviewed_count": 11,
   "publications": [
+    {
+      "recid": "3235925",
+      "title": "Integrable Halperin fractional quantum Hall edges beyond free theory",
+      "year": "2026",
+      "authors_html": "Zihan Zhou, Chen Bai, Yuqi Li, Biao Lian, Xiao Wang",
+      "venue": "arXiv:2612.02398",
+      "citation_count": 0,
+      "peer_reviewed": false,
+      "sort_date": "2026-12-01",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02398"
+        },
+        {
+          "label": "INSPIRE",
+          "url": "https://inspirehep.net/literature/3235925"
+        }
+      ]
+    },
     {
       "recid": "3193805",
       "title": "Universal meson spectra near $(1+1)$-dimensional Ising criticality",
@@ -56,7 +76,7 @@
       "year": "2026",
       "authors_html": "Yu-Xin Chao, Peiyun Ge, Zhen-Xing Hua, Chen Jia, Xiao Wang, Xinhui Liang, Zongpei Yue, Rong Lu, Meng Khoon Tey, Xiao Wang, Li You",
       "venue": "Physical Review Letters 136, 120407 (2026)",
-      "citation_count": 13,
+      "citation_count": 14,
       "peer_reviewed": true,
       "sort_date": "2026-03-27",
       "links": [
