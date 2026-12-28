@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-21T21:40:44+00:00",
+  "synced_at": "2026-12-28T23:23:09+00:00",
   "author": {
     "recid": "2163140",
     "name": "Xiao Wang",
@@ -7,9 +7,29 @@
     "orcid": "0000-0003-2898-3355",
     "profile_url": "https://inspirehep.net/authors/2163140?ui-citation-summary=true"
   },
-  "publication_count": 17,
+  "publication_count": 18,
   "peer_reviewed_count": 11,
   "publications": [
+    {
+      "recid": "3247874",
+      "title": "Spin dynamics of the decaying $E_8$ particles",
+      "year": "2026",
+      "authors_html": "Xiao Wang, Jianda Wu",
+      "venue": "arXiv:2612.27449",
+      "citation_count": 0,
+      "peer_reviewed": false,
+      "sort_date": "2026-12-16",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.27449"
+        },
+        {
+          "label": "INSPIRE",
+          "url": "https://inspirehep.net/literature/3247874"
+        }
+      ]
+    },
     {
       "recid": "3235925",
       "title": "Integrable Halperin fractional quantum Hall edges beyond free theory",
@@ -76,7 +96,7 @@
       "year": "2026",
       "authors_html": "Yu-Xin Chao, Peiyun Ge, Zhen-Xing Hua, Chen Jia, Xiao Wang, Xinhui Liang, Zongpei Yue, Rong Lu, Meng Khoon Tey, Xiao Wang, Li You",
       "venue": "Physical Review Letters 136, 120407 (2026)",
-      "citation_count": 14,
+      "citation_count": 15,
       "peer_reviewed": true,
       "sort_date": "2026-03-27",
       "links": [
@@ -100,7 +120,7 @@
       "year": "2026",
       "authors_html": "Yichen Xu, Xiao Wang",
       "venue": "arXiv:2602.22201",
-      "citation_count": 9,
+      "citation_count": 10,
       "peer_reviewed": false,
       "sort_date": "2026-02-25",
       "links": [
